@@ -1,0 +1,6 @@
+.venv_Maroc/
+__pycache__/
+*.pyc
+.DS_Store
+*.csv
+*.pkl
